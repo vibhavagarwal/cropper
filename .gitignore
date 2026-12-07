@@ -17,3 +17,15 @@ Thumbs.db
 
 build/
 dist/
+
+# Local agent files, secrets, logs
+.claude/
+.env
+.env.*
+*.log
+
+# Pipeline output and personal photos
+out/
+*.jpg
+*.jpeg
+*.raf
